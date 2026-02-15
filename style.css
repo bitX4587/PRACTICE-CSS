@@ -1,0 +1,59 @@
+body{
+    background-color: black;
+}
+h1{
+    color: maroon;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 3em;
+    font-style: bold;
+    border: 10px solid rgb(97, 14, 14);
+    border-radius: 10px;
+    text-shadow: 1px 1px;
+}
+a{
+    color: blue;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 1em;
+}
+#p1{
+    color: white;
+}
+#p2{
+    color: wheat;
+}
+#p3{
+    color: aliceblue;
+}
+#p4{
+    color: antiquewhite;
+}
+#p5{
+    color: aqua;
+}
+#p6{
+    color: aquamarine;
+}
+#p7{
+    color: azure;
+}
+#p8{
+    color: beige;
+}
+#p9{
+    color: bisque;
+}
+#full{
+    color: whitesmoke;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 1.5em;
+    border-top: 5px solid white;
+    border-bottom: 5px solid white;
+    border-left: 5px solid white;
+    border-right: 5px solid white;
+}
+.odd{
+    color: hsl(120, 100%, 25%);
+}
+.even{
+    color: violet;
+}

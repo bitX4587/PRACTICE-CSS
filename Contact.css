@@ -1,0 +1,26 @@
+h1{
+    text-shadow: 3px 3px 5px hsl(0, 71%, 32%), -3px -3px 5px hsl(212, 57%, 62%);
+}
+#boxs{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 3px 3px 5px;
+}
+body{
+    margin: 0px;
+
+}
+.box{
+    border: 5px solid;
+    font-size: 5em;
+    width: 250px;
+    height: 250px;
+    margin: auto;
+}
+#box1{
+    background-color: red;
+}
+#box2{
+    background-color: blue;
+}
